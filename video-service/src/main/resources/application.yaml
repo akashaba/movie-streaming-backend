@@ -15,11 +15,11 @@ server:
 
 #AWS Configuration
 aws:
-  access-key: ${AWS_ACCESS_KEY:}
-  secret-key: ${AWS_SECRET_KEY:}
+  access-key: ${AWS_ACCESS_KEY:access-key-to-be-added-later}
+  secret-key: ${AWS_SECRET_KEY:secret-key-to-be-added-later}
   s3:
-    bucket-name: ${AWS_BUCKET_NAME:}
-  region: ${AWS_REGIN:}
+    bucket-name: ${AWS_BUCKET_NAME:bucket-name-to-be-added-later}
+  region: ${AWS_REGION:region-to-be-added-later}
 
 #Actuator
 management:
