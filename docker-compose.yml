@@ -46,7 +46,7 @@ services:
   # ─────────────────────────────────────────
   kafka:
     image: confluentinc/cp-kafka:7.4.0
-    container_name: kafka
+    container_name: kafka-netflix
     depends_on:
       - zookeeper
     ports:
