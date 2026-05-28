@@ -9,6 +9,7 @@
         <option value="$PROJECT_DIR$/encoding-service/encoding-service/pom.xml" />
         <option value="$PROJECT_DIR$/streaming-service/streaming-service/pom.xml" />
         <option value="$PROJECT_DIR$/video-service/pom.xml" />
+        <option value="$PROJECT_DIR$/encoding-service/pom.xml" />
       </list>
     </option>
   </component>
